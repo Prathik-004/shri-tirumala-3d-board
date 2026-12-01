@@ -1,0 +1,8 @@
+{
+  "name": "Sree Thirumala 3D Boards",
+  "description": "Custom 3D LED boards, brass, stainless steel, gold titanium letters, and illuminated house name plates in Hosabasavanapura, Krishnarajapuram, Bengaluru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
